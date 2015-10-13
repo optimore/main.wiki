@@ -1,1 +1,1 @@
-Welcome to the main wiki!
+All learnings for the team can be presented here. Add as many pages as needed!
