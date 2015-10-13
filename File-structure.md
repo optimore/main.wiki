@@ -1,10 +1,35 @@
 File structure are as follows:
 
+# Read this document firs
+./README.md
 
+# Notice for anyone trying to run or build project: dependencies etc.
+./NOTICE.txt
 
+# needed libraries etc
+./lib
 
-src: The application and only the application’s source files.
+# project files and scripts/builds
+./src/main
+./src/main/amplbuild
+./src/main/cppbuild
+./src/main/gui
+./src/main/resources
+./src/main/resources/BashExample
+./src/main/resources/BashExample/myBashScript.sh
+./src/main/resources/BashExample/testBashScript.m
 
-lib: Any libs that get compiled by the project, third party or any needed in development.
+# files and scripts with testing with real test data
+./src/test
+./src/test/README.md
+./src/test/resources
+./src/test/testdata
 
-target: Output files and logs are placed here.
+# integration test of code:
+./src/integrationtests
+
+#save results and logs
+./target
+./target/logs
+./target/results
+
