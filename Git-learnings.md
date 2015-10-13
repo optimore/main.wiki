@@ -41,7 +41,7 @@ Usage:
 
 5. get working, work on files as before.
 
-..
+.. AFTER something is done, do this. This can also be used if you change platform/computer to keep working:
 
 6. git add *filepath* # stage files for commit
 	`git add --all # stage all files`
