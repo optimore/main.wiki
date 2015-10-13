@@ -50,8 +50,14 @@ Usage:
 
 7. git commit -m "*Commit message*" # update branch with lates files
 8. git push # push updates to server
+
 	`git push origin *your branch*`
+
 	`git push origin master`
+
+.. THIS is done when code is tested. Only stable code and working methods etc should be merged into master.
+
+Master is used to push code to main repo (optimore/main) by Design manager (Victor), therefor it must always be working!
 
 8. git checkout master # now grab the master code to merge into
 	`git merge *your branch* # merge your branch `
