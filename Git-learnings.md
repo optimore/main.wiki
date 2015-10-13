@@ -1,9 +1,9 @@
-All learnings for the team can be presented here. Add as many pages as needed!
+Git learnings are to be presented here:
 
 
 **Reset from old commit:**
 
-git reset --hard <old-commit-id>
+`git reset --hard <old-commit-id>`
 
-git push -f origin branch
+`git push -f origin branch`
 
