@@ -27,6 +27,7 @@ Setup:
 
 
 Usage: 
+
 1. Open your local client. Github gui or general terminal git interface.
 
 2. Only working on local content currently? git checkout *your branch* and keep working. 
