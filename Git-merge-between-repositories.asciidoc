@@ -1,0 +1,10 @@
+how to merge repositories:
+
+   188	14:58	cd main/
+   189	14:58	ls
+   190	14:59	git remote add guitest ../guitest
+   191	14:59	git fetch guitest
+   192	14:59	git branch guitest-master guitest/master
+   193	14:59	git branch
+   194	14:59	git merge guitest-master
+
