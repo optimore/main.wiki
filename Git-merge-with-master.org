@@ -27,7 +27,7 @@
    ``Fast-forward``
    ``src/main/matlab/Attributegenerator_norm.m          |   14 +``
    ``src/main/matlab/Attributegenerator_uniform.m       |   15 +``
-   `..... LOTS AND LOTS OF LINES .....`
+   ..... LOTS AND LOTS OF LINES .....
 
    ``133	8:47	git status``
    ``# On branch master``
