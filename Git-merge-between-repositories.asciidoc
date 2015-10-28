@@ -1,4 +1,6 @@
 how to merge repositories:
+http://blog.caplin.com/2013/09/18/merging-two-git-repositories/[http://blog.caplin.com/2013/09/18/merging-two-git-repositories/]
+
 
    188	14:58	cd main/
    189	14:58	ls
