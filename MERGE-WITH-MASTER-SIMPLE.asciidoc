@@ -2,7 +2,7 @@ How to merge to master for newbies! Short version: If there is a conflict use th
 
  git mergetool --tool=meld
 
-Here is a full example of the process:
+Here is a full example of the process: (continuous throughout the rest of this article)
 
  maiex-01:~/Repo/optimore/tabu> git branch
    dev
