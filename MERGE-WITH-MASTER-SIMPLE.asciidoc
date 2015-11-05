@@ -32,3 +32,5 @@ If merge fails, use the mergetool called meld:
    {local}: modified
    {remote}: modified
  Hit return to start merge resolution tool (meld):
+
+Press enter/return key and start the merging magic, select what code to keep in the GUI that pops up and when you are done just save the files and close that GUI. Keep doing this for all merge conflicts and before you know it you are free of conflict and find yourself merge with master: Success!
