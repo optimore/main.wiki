@@ -1,0 +1,33 @@
+How to merge to master for newbies! Short version: If there is a conflict use this command:
+ git mergetool --tool=meld
+
+
+
+ maiex-01:~/Repo/optimore/tabu> git branch
+   dev
+ '* devres
+   master
+ maiex-01:~/Repo/optimore/tabu> git checkout master
+ M	src/main/tabu/tabumain.m
+ Switched to branch 'master'
+ maiex-01:~/Repo/optimore/tabu> git pull origin master
+
+Merge with dev branch:
+
+ maiex-01:~/Repo/optimore/tabu> git merge dev
+ Auto-merging src/main/tabu/DoAction.m
+ CONFLICT (content): Merge conflict in src/main/tabu/DoAction.m
+ Auto-merging src/main/tabu/tabumain.m
+ CONFLICT (content): Merge conflict in src/main/tabu/tabumain.m
+ Automatic merge failed; fix conflicts and then commit the result.
+
+If merge fails, use the mergetool called meld:
+
+ maiex-01:~/Repo/optimore/tabu> git mergetool --tool=meld
+ Merging the files: src/main/tabu/DoAction.m
+ src/main/tabu/tabumain.m
+
+ Normal merge conflict for 'src/main/tabu/DoAction.m':
+   {local}: modified
+   {remote}: modified
+ Hit return to start merge resolution tool (meld):
